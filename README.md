@@ -1,9 +1,10 @@
 <div align= "center"><h1>Hi there, I'm Mariam Gad👋 </h1></div>
 
-- :computer: A fresh graduate computer engineer.
-- :mortar_board: Studied at Benha University - Shoubra branch.
-- :dizzy: Interested in problem solving.
-- :cloud: Currently I'm a Cloud Architecture Trainee at Information Technology Institute **(ITI)**.
+- :computer: Public Cloud Implementation Engineer at Orange Business since 2023.
+- :mortar_board: Graduated from Benha University - Computer & Software department.
+- :cloud: 9-Month Professional Diploma - Cloud Architecture track at Information Technology Institute **(ITI)**.
+
+
 
 ### :mailbox: You can reach me via 
 <a href="https://www.linkedin.com/in/mariam-gad/">
